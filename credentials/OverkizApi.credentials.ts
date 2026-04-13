@@ -12,7 +12,8 @@ export class OverkizApi implements ICredentialType {
 			displayName: 'Hostname',
 			name: 'hostname',
 			type: 'string',
-			default: 'https://ha101-1.overkiz.com',
+			default: 'ha101-1.overkiz.com',
+			hint: 'Hostname only — do not include a protocol (e.g. no https://)',
 		},
 		{
 			displayName: 'Email',

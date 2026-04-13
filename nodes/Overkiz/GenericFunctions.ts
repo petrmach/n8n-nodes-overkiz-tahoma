@@ -51,7 +51,7 @@ export async function getOverkizApi(
 		throw new NodeOperationError(this.getNode(), 'No credentials got returned!');
 	}
 
-	const hostname = credentials.hostname as string;
+	const hostname = (credentials.hostname as string).replace(/^https?:\/\//i, '');
 	const email = credentials.email as string;
 	const password = credentials.password as string;
 
