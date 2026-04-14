@@ -155,6 +155,34 @@ export class Overkiz implements INodeType {
 					},
 				},
 			},
+			{
+				displayName: 'Closure',
+				name: 'closure',
+				type: 'string',
+				default: '',
+				displayOptions: {
+					show: {
+						resource: ['object'],
+						operation: ['executeCommand'],
+						commandName: ['setClosureAndOrientationBlinds'],
+					},
+				},
+				hint: '0 = fully open, 100 = fully closed, empty = noop',
+			},
+			{
+				displayName: 'Orientation',
+				name: 'orientation',
+				type: 'string',
+				default: '',
+				displayOptions: {
+					show: {
+						resource: ['object'],
+						operation: ['executeCommand'],
+						commandName: ['setClosureAndOrientationBlinds'],
+					},
+				},
+				hint: '0 = fully open, 100 = fully closed, empty = noop',
+			},
 		],
 	};
 
