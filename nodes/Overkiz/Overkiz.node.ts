@@ -131,6 +131,7 @@ export class Overkiz implements INodeType {
 				type: 'options',
 				typeOptions: {
 					loadOptionsMethod: 'getObjectCommands',
+					loadOptionsDependsOn: ['objectURL'],
 				},
 				displayOptions: {
 					show: {
